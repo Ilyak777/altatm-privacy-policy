@@ -1,0 +1,1 @@
+# altatm-privacy-policy
